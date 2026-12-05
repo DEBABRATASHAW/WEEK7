@@ -1,0 +1,89 @@
+HYPOTHESIS TEST RESULTS
+alpha = 0.05 (two-sided); p_holm adjusts for 8 tests
+
+H1 Sales by region (ANOVA)
+    F               2.164
+    p               0.09724
+    df1             3
+    df2             96
+    eta_sq          0.06335
+    p_kruskal       0.03028
+    p_levene        0.4481
+    p_holm          0.4671
+    DECISION        FAIL TO REJECT H0 - not significant
+
+H2 Sales by product (ANOVA)
+    F               2.051
+    p               0.09343
+    df1             4
+    df2             95
+    eta_sq          0.07949
+    p_kruskal       0.1082
+    p_levene        0.4105
+    p_holm          0.4671
+    DECISION        FAIL TO REJECT H0 - not significant
+
+H3 Laptop vs Phone sales (Welch t)
+    t               0.565
+    df              41.56
+    p               0.5751
+    diff            1.908e+04
+    ci_low          -4.91e+04
+    ci_high         8.726e+04
+    cohens_d        0.1697
+    p_mannwhitney   0.629
+    p_holm          1
+    DECISION        FAIL TO REJECT H0 - not significant
+
+H4 Tenure: churned vs retained (Welch t)
+    t               -34.53
+    df              459.5
+    p               8.982e-130
+    diff            -34.15
+    ci_low          -36.1
+    ci_high         -32.21
+    cohens_d        -1.918
+    p_mannwhitney   1.996e-28
+    p_holm          7.186e-129
+    DECISION        REJECT H0 - significant
+
+H5 Monthly charges: churned vs retained (Welch t)
+    t               2.646
+    df              68.63
+    p               0.01008
+    diff            18.05
+    ci_low          4.442
+    ci_high         31.66
+    cohens_d        0.3502
+    p_mannwhitney   0.01825
+    p_holm          0.06048
+    DECISION        FAIL TO REJECT H0 - not significant
+
+H6 Churn vs contract (chi-square)
+    chi2            27.72
+    df              2
+    p               9.587e-07
+    cramers_v       0.2354
+    min_expected    15.26
+    p_holm          6.711e-06
+    DECISION        REJECT H0 - significant
+
+H7 Churn vs payment method (chi-square)
+    chi2            3.87
+    df              2
+    p               0.1445
+    cramers_v       0.08797
+    min_expected    16.85
+    p_holm          0.4671
+    DECISION        FAIL TO REJECT H0 - not significant
+
+H8 Churn vs senior status (chi-square)
+    chi2            0.1641
+    df              1
+    p               0.6855
+    cramers_v       0.01811
+    min_expected    26.39
+    p_holm          1
+    DECISION        FAIL TO REJECT H0 - not significant
+
+Note: t-test differences are first group minus second group, in the order named.
